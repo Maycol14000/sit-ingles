@@ -52,7 +52,7 @@ export function Slide8ListenVideo({ globalReveal }: { globalReveal: boolean }) {
           <div className="lg:col-span-9 bg-slate-950 workbook-card rounded-2xl overflow-hidden aspect-video w-full max-h-[410px] mx-auto flex items-center justify-center">
             <video
               ref={videoRef}
-              src="/assets/aistudio/video_e7c218e7.mp4"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/video_e7c218e7.mp4`}
               controls
               playsInline
               preload="metadata"
