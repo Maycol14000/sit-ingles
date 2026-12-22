@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.workbook-paper {
+  background-color: #FFFDF8;
+  background-image: radial-gradient(#E7DFD1 0.85px, transparent 0.85px);
+  background-size: 18px 18px;
+}
+
+.notebook-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 31px,
+    rgba(148, 163, 184, 0.28) 31px,
+    rgba(148, 163, 184, 0.28) 32px
+  );
+}
+
+.frequency-gradient {
+  background: linear-gradient(90deg, #22C55E 0%, #84CC16 26%, #FACC15 52%, #F97316 76%, #EF4444 100%);
+}
+
+.title-outline {
+  text-shadow:
+    -2px -2px 0 #0F172A,
+     2px -2px 0 #0F172A,
+    -2px  2px 0 #0F172A,
+     2px  2px 0 #0F172A,
+     0px  4px 0 #0F172A;
+}
+
+.title-outline-sm {
+  text-shadow:
+    -1.5px -1.5px 0 #0F172A,
+     1.5px -1.5px 0 #0F172A,
+    -1.5px  1.5px 0 #0F172A,
+     1.5px  1.5px 0 #0F172A,
+     0px  2.5px 0 #0F172A;
+}
+
+.workbook-card {
+  border: 2.5px solid #1E293B;
+  box-shadow: 4px 4px 0px #1E293B;
+}
+
+.workbook-card-sm {
+  border: 2px solid #1E293B;
+  box-shadow: 2.5px 2.5px 0px #1E293B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
